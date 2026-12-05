@@ -52,11 +52,11 @@ I'm currently applying to bachelor's programs, and I'm always up for collaborati
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#5](https://github.com/samirkhadka841-afk/studygenius-ai/issues/5) in [samirkhadka841-afk/studygenius-ai](https://github.com/samirkhadka841-afk/studygenius-ai)
-2. 🔒 Closed issue [#1](https://github.com/samirkhadka841-afk/LaunchSphere/issues/1) in [samirkhadka841-afk/LaunchSphere](https://github.com/samirkhadka841-afk/LaunchSphere)
-3. ❗ Opened issue [#1](https://github.com/samirkhadka841-afk/LaunchSphere/issues/1) in [samirkhadka841-afk/LaunchSphere](https://github.com/samirkhadka841-afk/LaunchSphere)
-4. 🔒 Closed issue [#1](https://github.com/samirkhadka841-afk/Kiln/issues/1) in [samirkhadka841-afk/Kiln](https://github.com/samirkhadka841-afk/Kiln)
-5. ❗ Opened issue [#1](https://github.com/samirkhadka841-afk/Kiln/issues/1) in [samirkhadka841-afk/Kiln](https://github.com/samirkhadka841-afk/Kiln)
+1. 🔒 Closed issue [#5](https://github.com/samirkhadka841-afk/studygenius-ai/issues/5) in [samirkhadka841-afk/studygenius-ai](https://github.com/samirkhadka841-afk/studygenius-ai)
+2. ❗ Opened issue [#5](https://github.com/samirkhadka841-afk/studygenius-ai/issues/5) in [samirkhadka841-afk/studygenius-ai](https://github.com/samirkhadka841-afk/studygenius-ai)
+3. 🔒 Closed issue [#1](https://github.com/samirkhadka841-afk/LaunchSphere/issues/1) in [samirkhadka841-afk/LaunchSphere](https://github.com/samirkhadka841-afk/LaunchSphere)
+4. ❗ Opened issue [#1](https://github.com/samirkhadka841-afk/LaunchSphere/issues/1) in [samirkhadka841-afk/LaunchSphere](https://github.com/samirkhadka841-afk/LaunchSphere)
+5. 🔒 Closed issue [#1](https://github.com/samirkhadka841-afk/Kiln/issues/1) in [samirkhadka841-afk/Kiln](https://github.com/samirkhadka841-afk/Kiln)
 <!--END_SECTION:activity-->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:24243e&height=2&width=100%25" width="100%"/>
